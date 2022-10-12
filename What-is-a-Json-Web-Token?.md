@@ -1,0 +1,1 @@
+A Json Web Token ([JWT](https://www.rfc-editor.org/rfc/rfc7519)) is a secure messaging method. A JWT can be used to either authenticate a user or to transmit a message and ensure that the message has not be tampered with.
