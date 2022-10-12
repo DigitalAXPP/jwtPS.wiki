@@ -1,0 +1,3 @@
+Welcome to the jwtPS wiki!
+
+This project provides a library to create Json Web Tokens (JWT) in a simple manner. The idea for this project came through my work when I needed to create a JWT as authentication method for a SaaS portal. The vendor provided two scripts: one in Python and one in PowerShell. The python script was a few lines long. In comparison, the PowerShell script had at least 50 lines. I took the architecture of that PowerShell script and build the first version of this library. It is using OpenSSL and creates temporarily files to store the byte array of the signature.
