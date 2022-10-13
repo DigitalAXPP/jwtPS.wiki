@@ -1,6 +1,10 @@
 A Json Web Token ([JWT](https://www.rfc-editor.org/rfc/rfc7519)) is a secure messaging method. A JWT can be used to either authenticate a user or to transmit a message and ensure that the message has not be tampered with. A useful website to check your JWTs is [jwt.io](https://jwt.io). You find there a list of libraries for most programming languages and you can also verify whether your JWT signature is valid.
 
-A JWT can be divided in three parts and is BASE64 encrypted. There is the header `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9` which translates in our example to:
+A JWT can be divided in three parts and is BASE64 encrypted. I take the example from jwt.io with the signature secret `$up@erSe(re!`.
+```
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.grqREe-YG6jN9ZuZdr1vHwdJ-3f4CxgnihYhmvFxAXs
+```
+The header `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9` translates in our example to:
 ```json
 {
   "alg": "HS256",
