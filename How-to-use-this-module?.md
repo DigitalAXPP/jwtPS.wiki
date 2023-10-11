@@ -43,3 +43,14 @@ $jwt = New-JWT -FilePath $key -Algorithm $alg -Payload $claim
 ```
 
 ## If you want to provide a custom header
+The custom header property is optional parameter which accepts a `Hashtable`.
+If you don't provide a custom header the function will automatically create a header with `typ` and `alg` property. `typ` will have the value `JWT` and `alg` will contain the algorithm id you set in `Algorithm`.
+In case you want to provide a custom header you should be aware that these keys will _not_ be overridden and the content of the hashtable is not verified!
+For example, if you create this hashtable:
+```
+$header = @{
+  "alg" = "XZ256",
+  "enc" = "Key"
+}
+```
+The function will automatically add `"typ" = "JWT"` but will _not_ correct `XZ256` with the algorithm provided in `Algorithm`.
