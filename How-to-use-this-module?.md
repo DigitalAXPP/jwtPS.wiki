@@ -49,8 +49,8 @@ In case you want to provide a custom header you should be aware that these keys 
 For example, if you create this hashtable:
 ```
 $header = @{
-  "alg" = "XZ256",
-  "enc" = "Key"
+  alg = "XZ256",
+  enc = "Key"
 }
 ```
 The function will automatically add `"typ" = "JWT"` but will _not_ correct `XZ256` with the algorithm provided in `Algorithm`.
